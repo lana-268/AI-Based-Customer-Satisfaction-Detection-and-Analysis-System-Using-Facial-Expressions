@@ -1,0 +1,6 @@
+opencv-python
+deepface
+tf-keras
+tensorflow
+matplotlib
+pandas
